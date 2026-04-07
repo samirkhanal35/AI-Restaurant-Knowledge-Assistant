@@ -1,0 +1,51 @@
+*.tmp
+/build/
+!important.log
+**/temp/
+
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# -----------------------
+# Virtual environments
+# -----------------------
+venv/
+env/
+.venv/
+
+# -----------------------
+# MacOS / OS files
+# -----------------------
+.DS_Store
+
+# -----------------------
+# IDE files
+# -----------------------
+.vscode/
+.idea/
+
+# -----------------------
+# Logs
+# -----------------------
+*.log
+logs/
+
+# -----------------------
+# Data (optional)
+# -----------------------
+# Ignore all data except menu.csv and inventory.csv
+data/*
+!data/menu.csv
+!data/inventory.csv
+
+# -----------------------
+# Streamlit cache / temp
+# -----------------------
+.streamlit/

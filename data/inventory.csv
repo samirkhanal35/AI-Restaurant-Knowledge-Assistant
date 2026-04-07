@@ -1,0 +1,6 @@
+Item,Category,Quantity,Restock_Level,Supplier
+Tomato,Vegetable,50,30,SupplierA
+Chicken Breast,Meat,20,15,SupplierB
+Cheese,Dairy,40,25,SupplierC
+Lettuce,Vegetable,30,20,SupplierD
+Croutons,Grains,25,15,SupplierE
